@@ -121,9 +121,12 @@ UNIT_DELTA = DELTA  # as in Section 4.1
 UNIT_RHO = RHO  # as in Section 4.1
 UNIT_T = T_HORIZON  # as in Section 4.1
 UNIT_X0 = X0  # as in Section 4.1
-UNIT_K_LIST = (1, 2, 4, 8, 16, 32)  # truncation levels K, not specified in the paper
-UNIT_CLOSURES = ("unity", "geometric")  # closures of the truncated hierarchy; the paper specifies none
+UNIT_K_LIST = (1, 2, 3, 4, 5, 6, 8, 16)  # truncation levels K, not specified in the paper
+UNIT_CLOSURES = ("unity", "geometric", "lognormal")  # closures B^(K+1) of the truncated hierarchy; the paper specifies none
 UNIT_MC_PATHS = 200_000  # Monte Carlo paths for the value-function check, not specified in the paper
 UNIT_MC_POINTS = (0.0, 10.0, 20.0, 30.0)  # evaluation times for the value-function check, not specified in the paper
 UNIT_MC_DT = 0.25  # quadrature step for Y, years, numerical choice
 UNIT_MC_SEED = 7  # RNG seed, not specified in the paper
+UNIT_MC_K = 3  # truncation level (lognormal closure) used for the Monte Carlo value check, numerical choice
+UNIT_MC_CLOSURE = "lognormal"  # closure used for the Monte Carlo value check, numerical choice
+UNIT_MC_X_POINTS = (1000.0,)  # evaluation wealth, X0 (Online Appendix OC.2 suggests x0 = 1000)

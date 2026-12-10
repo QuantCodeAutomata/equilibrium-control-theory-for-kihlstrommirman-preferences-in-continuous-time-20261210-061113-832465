@@ -1,0 +1,25 @@
+closure,K,status,annuity_t0,annuity_t5,annuity_t10,annuity_t15,annuity_t20,annuity_t25,annuity_t30,annuity_t35,annuity_t40,L_0,B1_min,B1_positive,B1_monotone_in_t
+unity,1,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+unity,2,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+unity,3,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+unity,4,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+unity,5,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+unity,6,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+unity,8,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+unity,16,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+geometric,1,ok,12.541012375000118,12.274731045206723,11.884864932114457,11.314056658108058,10.478328508028703,9.254727567467473,7.463236803931662,4.840290834577394,1.0,-7.50800852720971,0.006358209113505328,True,True
+geometric,2,ok,344.01096743724287,189.10270491691952,104.97970039420659,59.14595305528383,33.953573932067506,19.785906528529303,11.35522590517347,5.684997697410634,1.0,-2.860003396637488,8.449974977008313e-06,True,True
+geometric,3,ok,6.43098818779894,6.3723212040574095,6.28638451458895,6.160315543894621,5.974284695607059,5.693517573652513,5.232654216196186,4.226458245207533,1.0,-12.371220557071979,0.02417934746345054,True,True
+geometric,4,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+geometric,5,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+geometric,6,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+geometric,8,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+geometric,16,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+lognormal,1,ok,6.500167688282613,6.400613161830253,6.252036139538192,6.029975244259912,5.697267417126566,5.196519682966103,4.435660994662784,3.2488141823026813,1.0,-14.04994800658811,0.02366741788406916,True,True
+lognormal,2,ok,15.837843761215805,15.305018404888648,14.585832747241708,13.616430613634911,12.31223894562768,10.562267968139341,8.222632068621582,5.109310033197597,1.0,-6.424158704347776,0.003986647998182777,True,True
+lognormal,3,ok,25.916923122510095,22.499560522727815,19.45205271910419,16.664731880462817,14.013951283872446,11.349848659686366,8.479456361048875,5.143905605530397,1.0,-5.575359932109787,0.0014887888893459812,True,True
+lognormal,4,ok,7.201627771294141,7.469214690389279,7.821713584054271,8.243987804575617,8.633522613017256,8.666634440901166,7.680566902309591,5.075280230980678,1.0,-9.206189313530215,0.013116711391047834,True,False
+lognormal,5,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+lognormal,6,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+lognormal,8,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
+lognormal,16,failed: ODE integration failed: Required step size is less than spacing between numbers.,,,,,,,,,,,,,
