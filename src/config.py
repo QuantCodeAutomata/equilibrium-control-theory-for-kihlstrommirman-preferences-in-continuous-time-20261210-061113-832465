@@ -130,3 +130,8 @@ UNIT_MC_SEED = 7  # RNG seed, not specified in the paper
 UNIT_MC_K = 3  # truncation level (lognormal closure) used for the Monte Carlo value check, numerical choice
 UNIT_MC_CLOSURE = "lognormal"  # closure used for the Monte Carlo value check, numerical choice
 UNIT_MC_X_POINTS = (1000.0,)  # evaluation wealth, X0 (Online Appendix OC.2 suggests x0 = 1000)
+UNIT_REF_PATHS = 200_000  # paths of the moment-based reference solution of the unit-RRA system (no truncation), numerical choice
+UNIT_REF_STEP = 0.5  # time step of the moment-based reference, years, numerical choice
+UNIT_REF_SEEDS = (1, 2)  # seeds of two independent reference solutions, not specified in the paper
+UNIT_REF_ORDERS = (1, 2, 3)  # orders k of B^(k) tabulated by the reference, numerical choice
+UNIT_REF_CHECK_TIMES = (5.0, 15.0, 25.0, 35.0)  # times of the finite-difference ODE residual check, numerical choice
