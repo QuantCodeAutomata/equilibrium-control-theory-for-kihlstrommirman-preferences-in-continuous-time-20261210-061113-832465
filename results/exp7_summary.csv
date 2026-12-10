@@ -1,0 +1,5 @@
+check,n,max_abs_z,max_rel_error,share_nonneg,min_quotient,share_strictly_positive_3se,n_paths
+V = J (R2),36,0.7272737929799076,0.0007903112394480314,,,,1000000
+f closed form (R1),216,0.7272737929799076,0.0007903112394480314,,,,1000000
+Feynman-Kac recursion (3.12),36,0.081003375796716,2.082422394942843e-05,,,,1000000
+"weak-equilibrium quotient >= 0 (R3), within 3 se",720,,,1.0,6.392097694961571e-07,1.0,1000000
