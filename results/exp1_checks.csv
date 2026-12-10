@@ -1,0 +1,5 @@
+alpha,k_bar,C_kbar_minus_1,C_paper,C_below_2,positive,ordered,min_coefficient,annuity_monotone_decreasing,A_k_bar_equals_one,pi_hat
+2,1,0.060625000000000005,0.0606,True,True,True,1.0,True,True,0.8749999999999999
+3,2,0.05722222222222223,0.0572,True,True,True,1.0,True,True,0.5833333333333333
+4,3,0.052968749999999995,0.053,True,True,True,1.0,True,True,0.43749999999999994
+10,9,0.041025,0.041,True,True,True,1.0,True,True,0.175

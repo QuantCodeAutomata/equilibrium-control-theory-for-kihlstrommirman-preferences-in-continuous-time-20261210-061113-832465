@@ -1,0 +1,4 @@
+check,value
+alpha=2: max|A^(1)-1|,0.0
+alpha=2: max residual of Merton ODE (finite differences),0.000561111835706285
+alpha=2: max|a_KM - a_EZ| (Merton annuity),1.6253736134785868e-09
